@@ -1,0 +1,17 @@
+node_modules/
+.next/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+coverage/
+.dart_tool/
+.packages
+pubspec.lock
+android/.gradle/
+ios/Pods/
+*.jks
+*.keystore
